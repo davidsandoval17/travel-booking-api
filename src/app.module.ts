@@ -1,6 +1,5 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
-import { AppService } from './app.service';
 import { UserModule } from './user/user.module';
 import { ResourceModule } from './resource/resource.module';
 import { RatingModule } from './rating/rating.module';
@@ -28,6 +27,5 @@ import { OrderDetailModule } from './order-detail/order-detail.module';
     OrderDetailModule,
   ],
   controllers: [AppController],
-  providers: [AppService],
 })
 export class AppModule {}

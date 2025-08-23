@@ -1,4 +1,12 @@
-import { Controller, Get, Post, Body, Patch, Param, Delete } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  Post,
+  Body,
+  Patch,
+  Param,
+  Delete,
+} from '@nestjs/common';
 import { BoardingService } from './boarding.service';
 import { CreateBoardingDto } from './dto/create-boarding.dto';
 import { UpdateBoardingDto } from './dto/update-boarding.dto';
@@ -23,7 +31,10 @@ export class BoardingController {
   }
 
   @Patch(':id')
-  update(@Param('id') id: string, @Body() updateBoardingDto: UpdateBoardingDto) {
+  update(
+    @Param('id') id: string,
+    @Body() updateBoardingDto: UpdateBoardingDto,
+  ) {
     return this.boardingService.update(+id, updateBoardingDto);
   }
 
