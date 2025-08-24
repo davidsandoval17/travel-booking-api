@@ -6,7 +6,7 @@ import { IUser } from 'src/user/entities/user.interface';
  */
 export interface IOrder extends IBaseEntity {
   /** Total de la orden */
-  total: number;
+  total: string;
   /** Usuario que realiza la orden */
   user: IUser;
 }

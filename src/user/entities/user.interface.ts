@@ -12,7 +12,7 @@ export interface IUser extends IBaseEntity {
   /** Correo electrónico */
   email: string;
   /** Hash de la contraseña */
-  password_hash: string;
+  passwordHash: string;
   /** URL del avatar */
   avatar: string;
 }

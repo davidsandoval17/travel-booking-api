@@ -11,9 +11,22 @@ import { ProductModule } from './product/product.module';
 import { ScheduledDepartureModule } from './scheduled-departure/scheduled-departure.module';
 import { OrderModule } from './order/order.module';
 import { OrderDetailModule } from './order-detail/order-detail.module';
+import { TypeOrmModule } from '@nestjs/typeorm';
 
 @Module({
   imports: [
+    TypeOrmModule.forRoot({
+      type: 'mysql',
+      host: 'localhost',
+      port: 3306,
+      username: 'root',
+      password: '',
+      database: 'travel_booking_db',
+      autoLoadEntities: true,
+      synchronize: true,
+      logger: 'debug',
+      logging: true,
+    }),
     UserModule,
     ResourceModule,
     RatingModule,

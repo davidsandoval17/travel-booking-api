@@ -12,9 +12,9 @@ export interface IProduct extends IBaseEntity {
   /** Descripción del producto */
   description: string;
   /** Precio del producto */
-  price: number;
+  price: string;
   /** Monto de descuento (si aplica) */
-  discountAmount: number | null;
+  discountAmount: string | null;
   /** Tipo de producto */
   type: ProductType;
   /** Categoría del producto */

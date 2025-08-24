@@ -12,6 +12,10 @@ export interface IPassenger {
   name: string;
   /** Fecha de nacimiento del pasajero */
   birthDate: Date;
+  /** Número de teléfono del pasajero */
+  phone: string;
+  /** Número de documento */
+  documentNumber: string;
 }
 
 /**
@@ -21,7 +25,7 @@ export interface IOrderDetail extends IBaseEntity {
   /** Orden asociada */
   order: IOrder;
   /** Salida programada asociada */
-  scheduledDepartureId: IScheduledDeparture;
+  scheduledDeparture: IScheduledDeparture;
   /** Pasajero asociado */
   passenger: IPassenger;
 }
