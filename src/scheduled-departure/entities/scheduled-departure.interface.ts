@@ -16,9 +16,9 @@ export interface IScheduledDeparture extends IBaseEntity {
   /** Movilidad utilizada en la salida */
   mobility: IMobility;
   /** Fecha de salida */
-  departureDate: Date;
+  departureDate: string;
   /** Hora de salida */
-  departureTime: Date;
+  departureTime: string;
   /** Capacidad total */
   totalCapacity: number;
   /** Capacidad disponible */

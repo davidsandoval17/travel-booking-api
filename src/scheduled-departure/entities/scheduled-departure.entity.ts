@@ -13,10 +13,10 @@ export class ScheduledDeparture
   implements IScheduledDeparture
 {
   @Column({ name: 'departure_date', type: 'date' })
-  departureDate: Date;
+  departureDate: string;
 
   @Column({ name: 'departure_time', type: 'time' })
-  departureTime: Date;
+  departureTime: string;
 
   @Column({ name: 'total_capacity' })
   totalCapacity: number;

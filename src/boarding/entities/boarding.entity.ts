@@ -9,6 +9,9 @@ export class Boarding extends BaseEntity implements IBoarding {
   @Column()
   name: string;
 
+  @Column()
+  address: string;
+
   @Column({ type: 'text' })
   reference: string;
 

@@ -7,6 +7,8 @@ import { Coords } from 'src/common/types/coords.type';
 export interface IBoarding extends IBaseEntity {
   /** Nombre del punto de embarque */
   name: string;
+  /** Dirección del punto de embarque */
+  address: string;
   /** Referencia del punto de embarque */
   reference: string;
   /** Coordenadas geográficas */
