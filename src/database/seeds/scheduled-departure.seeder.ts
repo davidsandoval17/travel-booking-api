@@ -50,7 +50,7 @@ export default class ScheduledDepartureSeeder implements Seeder {
     for (const product of products) {
       for (const mobility of mobilities) {
         for (const boarding of boardings) {
-          await scheduledDepartureFactory.saveMany(2, {
+          await scheduledDepartureFactory.save({
             product,
             boarding,
             mobility,

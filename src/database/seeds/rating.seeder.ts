@@ -21,7 +21,7 @@ export default class RatingSeeder implements Seeder {
 
     for (const product of products) {
       for (const user of users) {
-        await ratingFactory.saveMany(10, {
+        await ratingFactory.save({
           user,
           product,
         });

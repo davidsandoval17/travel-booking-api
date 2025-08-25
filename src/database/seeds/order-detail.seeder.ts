@@ -19,7 +19,7 @@ export default class OrderDetailSeeder implements Seeder {
     const orderDetailFactory = factoryManager.get(OrderDetail);
     for (const order of orders) {
       for (const scheduledDeparture of scheduledDepartures) {
-        await orderDetailFactory.saveMany(1, { order, scheduledDeparture });
+        await orderDetailFactory.save({ order, scheduledDeparture });
       }
     }
     console.log('Order details seeded... ✅');

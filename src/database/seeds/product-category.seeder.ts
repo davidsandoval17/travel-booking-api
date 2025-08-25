@@ -21,7 +21,7 @@ export default class ProductCategorySeeder implements Seeder {
       },
     ]);
     const productCategoryFactory = factoryManager.get(ProductCategory);
-    await productCategoryFactory.saveMany(5);
+    await productCategoryFactory.save();
     console.log('Product categories seeded... ✅');
   }
 }

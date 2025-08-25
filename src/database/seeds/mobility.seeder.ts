@@ -24,7 +24,7 @@ export default class MobilitySeeder implements Seeder {
       },
     ]);
     const mobilityFactory = factoryManager.get(Mobility);
-    await mobilityFactory.saveMany(2);
+    await mobilityFactory.save();
     console.log('Mobility seeded... ✅');
   }
 }

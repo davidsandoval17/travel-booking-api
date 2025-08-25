@@ -16,7 +16,7 @@ export default class BoardingSeeder implements Seeder {
     const repository = dataSource.getRepository(Boarding);
     await repository.insert([boardingSanborjaMock, boardingLaMarinaMock]);
     const boardingFactory = factoryManager.get(Boarding);
-    await boardingFactory.saveMany(2);
+    await boardingFactory.save();
     console.log('Boarding seeded... ✅');
   }
 }
