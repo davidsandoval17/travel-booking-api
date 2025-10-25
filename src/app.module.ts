@@ -12,6 +12,7 @@ import { ScheduledDepartureModule } from './scheduled-departure/scheduled-depart
 import { OrderModule } from './order/order.module';
 import { OrderDetailModule } from './order-detail/order-detail.module';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { AuthModule } from './auth/auth.module';
 
 @Module({
   imports: [
@@ -27,6 +28,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       logger: 'debug',
       logging: true,
     }),
+    AuthModule,
     UserModule,
     ResourceModule,
     RatingModule,
@@ -38,6 +40,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
     ScheduledDepartureModule,
     OrderModule,
     OrderDetailModule,
+    AuthModule,
   ],
   controllers: [AppController],
 })

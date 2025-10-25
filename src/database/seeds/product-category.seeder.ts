@@ -1,6 +1,10 @@
 import { ProductCategory } from 'src/product-category/entities/product-category.entity';
 import { DataSource } from 'typeorm';
 import { Seeder, SeederFactoryManager } from 'typeorm-extension';
+import {
+  productCategoryFullDayMock,
+  productCategoryTravelMock,
+} from '../mocks/product-category.mock';
 
 export default class ProductCategorySeeder implements Seeder {
   track?: boolean | undefined;
@@ -11,14 +15,8 @@ export default class ProductCategorySeeder implements Seeder {
     console.log('Seeding product categories...');
     const repository = dataSource.getRepository(ProductCategory);
     await repository.insert([
-      {
-        name: 'Full days',
-        description: 'Categoría para días completos.',
-      },
-      {
-        name: 'Viajes',
-        description: 'Categoría para viajes.',
-      },
+      productCategoryFullDayMock,
+      productCategoryTravelMock,
     ]);
     const productCategoryFactory = factoryManager.get(ProductCategory);
     await productCategoryFactory.save();

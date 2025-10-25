@@ -15,10 +15,13 @@ describe('Admin E2E Tests', () => {
     await app.init();
   });
 
-  it('should register a new product', async () => {
-    // Test implementation
+  afterAll(async () => {
+    await app.close();
+  });
+
+  it('should register a new product', () => {
     // iniciar sesión como administrador
-    // obtener productos y acategorías vacíos
+    // obtener productos y acategorías
     // agregar una nueva categoría
     // agregar una nueva imagen
     // agregar un nuevo producto
